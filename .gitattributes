@@ -1,0 +1,3 @@
+* text=auto
+# cmd.exe needs CRLF line ends. Keep the bytes as they are, in the repo and in a download.
+*.cmd -text
